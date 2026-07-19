@@ -105,3 +105,46 @@ img {
 .logos img {
     height: 100px;
 }
+
+/* services section style */
+
+.services-root {
+    display: flex;
+    flex-direction: column;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.services-up {
+    text-align: center;
+    font-weight: bolder;
+    margin-top: 50px;
+    margin-bottom: 25px;
+}
+
+.card {
+    height: 250px;
+    width: 356px;
+    border: 2px solid gray;
+    border-radius: 12px;
+    text-align: center;
+    margin: 10px;
+    padding-top: 32px;
+    box-sizing: border-box;
+    font-weight: bold;
+}
+
+.card>img:first-child {
+    height: 50px !important;
+    width: 50px !important;
+}
+
+.srv-img {
+    height: 20px !important;
+    width: 80px !important;
+}
