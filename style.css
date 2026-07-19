@@ -57,3 +57,38 @@ img {
 .logo img {
     height: 50px;
 }
+
+
+/* banner section style */
+.banner-root {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.3)),
+        url("./images/banner.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.banner-container {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    height: 650px;
+    width: 100%;
+}
+
+.banner-left h4 {
+    text-align: center;
+    color: white;
+}
+
+.banner-left h2 {
+    color: orange;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.banner-right img {
+    height: 650px;
+}
