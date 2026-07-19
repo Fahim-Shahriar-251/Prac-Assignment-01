@@ -2,7 +2,7 @@
     padding: 0;
     margin: 0;
     font-family: 0;
-    font-family: 'Courier New', Courier, monospace;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 img {
@@ -23,6 +23,16 @@ img {
     border: none;
     font-size: x-large;
     font-weight: bold;
+}
+
+.outline-btn {
+    border: none;
+    border-radius: 12px;
+    background-color: #0DCAF0;
+    font-size: large;
+    padding: 10px;
+    margin-bottom: 20px;
+    cursor: pointer;
 }
 
 /* navbar style */
@@ -147,4 +157,43 @@ img {
 .srv-img {
     height: 20px !important;
     width: 80px !important;
+}
+
+/*hire us section style */
+
+.hire-us-root {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+    gap: 100px;
+}
+
+.hire-us-right {
+    display: flex;
+    flex-direction: column;
+    width: 660px;
+    height: 631;
+}
+
+.hire-us-right p {
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+.call-us {
+    display: flex;
+}
+
+.call-us-img {
+    height: 50px;
+    width: 50px;
+}
+
+.call-us {
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.color-us {
+    color: orange;
 }
